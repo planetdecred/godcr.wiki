@@ -2,7 +2,7 @@
 
 Currently the project does not have any functionality.
 
-[This](https://github.com/raedahgroup/godcr-gio/pulls) aims to fix that.
+[This](https://github.com/raedahgroup/godcr-gio/pull/3) aims to fix that.
 
 ## Contributing
 The [project](https://github.com/raedahgroup/godcr-gio/projects/1) board is where all work done is managed.
