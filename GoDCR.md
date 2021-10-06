@@ -1,4 +1,4 @@
-GoDCR: GoLang Native Desktop Wallet
+GoLang Native Desktop Wallet
 
 GoDCR is a desktop wallet for Decred. It was written using [Gio](http://gioui.org), a GoLang library for implementing immediate mode user interfaces. GoDCR shares backend golang code with the decred mobile wallets via the dcrlibwallet component. A short video demoing it was shown [here](https://twitter.com/planetdecred/status/1290753362829352960).
 
