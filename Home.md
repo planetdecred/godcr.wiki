@@ -10,6 +10,5 @@ We plan to do an official releases of godcr for windows, mac, and unix platforms
 
 In advancing the state of this software, we are collaborating with the gio project by making upstream contributions for new gio components we build and discussing with the gio team about upcoming features. As gio is a crucial component for godcr, this proposal will include sponsorship of $1000 per month for the gio project. This has been discussed with Gio lead Elias Naur, and Decred will be listed as a sponsor on the gio website. The full success of godcr is being rooted for, and godcr aims to be a hero application to demonstrate what gio makes possible with golang.
 
-[Current GoDCR mockups](https://www.figma.com/file/dl0GcBPAFUF1iLrNg56bkJ/Preview?node-id=196%3A16848)
-
-[WIP GoDCR mockups](https://www.figma.com/file/dl0GcBPAFUF1iLrNg56bkJ/Preview?node-id=0%3A1)
+- [Current GoDCR mockups](https://www.figma.com/file/dl0GcBPAFUF1iLrNg56bkJ/Preview?node-id=196%3A16848)
+- [WIP GoDCR mockups](https://www.figma.com/file/dl0GcBPAFUF1iLrNg56bkJ/Preview?node-id=0%3A1)
