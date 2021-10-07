@@ -21,6 +21,7 @@ GoDCR aims to provide a feature complete Graphical SPV or Full Node Decred walle
 - Voting
   - Consensus Rules
   - Proposals
+  - Treasury Spends
 - DEX
 
 ## Mock Ups
