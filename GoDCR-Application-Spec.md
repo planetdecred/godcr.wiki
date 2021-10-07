@@ -19,6 +19,8 @@ GoDCR aims to provide a feature complete Graphical SPV or Full Node Decred walle
 - Privacy Mixing
 - Ticket Staking
 - Voting
+  - Consensus Rules
+  - Proposals
 - DEX
 
 ## Mock Ups
