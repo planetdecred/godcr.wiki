@@ -26,5 +26,4 @@ GoDCR aims to provide a feature complete Graphical SPV or Full Node Decred walle
 
 ## Mock Ups
 
-- [Current GoDCR mockups](https://www.figma.com/file/dl0GcBPAFUF1iLrNg56bkJ/Preview?node-id=196%3A16848)
-- [WIP GoDCR mockups](https://www.figma.com/file/dl0GcBPAFUF1iLrNg56bkJ/Preview?node-id=0%3A1)
+- [Current GoDCR mockups](https://www.figma.com/file/e0cYaAzkXyXXPY00v23cQY/GoDCR)
